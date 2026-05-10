@@ -1,4 +1,3 @@
-# 🌐 Network Simulation Tutorial
 
 Complete guide to simulating fake news and information spread on social networks.
 
