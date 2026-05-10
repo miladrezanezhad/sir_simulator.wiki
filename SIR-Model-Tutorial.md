@@ -1,4 +1,3 @@
-# 📈 SIR Model Tutorial
 
 Complete guide to understanding and using the SIR (Susceptible-Infected-Recovered) epidemic model.
 
