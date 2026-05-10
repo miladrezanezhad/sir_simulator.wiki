@@ -1,5 +1,4 @@
 
-# 🧬 SEIR Model Tutorial
 
 Complete guide to understanding and using the SEIR (Susceptible-Exposed-Infected-Recovered) epidemic model.
 
