@@ -1,4 +1,3 @@
-# 🚀 Getting Started
 
 This guide will help you install and run your first epidemic simulation in minutes.
 
